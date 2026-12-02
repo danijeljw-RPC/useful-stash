@@ -24,7 +24,7 @@ living document, not a one-time form.
 
 1. Name (as you want it to appear publicly), and any preferred short form
    or handle?
-   **Answer:** DJ Wynyard or just "DJ"
+   **Answer:** DJ Wynyard-McClay or just "DJ"
 1. Current title/role, and where (company, or "independent")?
    **Answer:** CTO Avanoa Technology and Founder of RePass Cloud
 1. One-line description of what you do, in your own words — not a job
@@ -548,11 +548,11 @@ narrative sections above have given you material to draw from.
 
 1. Short `bio` (1–3 sentences, written in third person for byline use).
 
-   **Answer:** DJ Wynyard is a CTO, founder and practical technologist with more than 20 years in software, platforms and automation. He builds complicated systems, breaks fashionable ideas down to their useful parts, and explains what actually worked—with runnable examples, honest caveats and considerably less corporate bullshit.
+   **Answer:** DJ Wynyard-McClay is a CTO, founder and practical technologist with more than 20 years in software, platforms and automation. He builds complicated systems, breaks fashionable ideas down to their useful parts, and explains what actually worked—with runnable examples, honest caveats and considerably less corporate bullshit.
 
 1. Avatar image (source file/URL) and descriptive `avatarAlt` text.
 
-   **Answer:** Source file: `/my_avatar.png` at the repository root. Use the alt text: `Portrait of DJ Wynyard`.
+   **Answer:** Source file: `/my_avatar.png` at the repository root. Use the alt text: `Portrait of DJ Wynyard-McClay`.
 
 1. Personal/professional `website` URL.
 

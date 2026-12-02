@@ -170,12 +170,12 @@ Recommended author frontmatter:
 
 ```yaml
 ---
-name: "DJ Wynyard"
+name: "DJ Wynyard-McClay"
 slug: "dj"
 role: "Author and creator"
 bio: null
 avatar: null
-avatarAlt: "DJ Wynyard"
+avatarAlt: "DJ Wynyard-McClay"
 website: "https://usefulstash.com"
 socials:
   github: null
@@ -205,7 +205,7 @@ Author requirements:
 - Support multiple author IDs per article and guest authors without schema changes.
 - Reject unknown author IDs at build time.
 
-The first author entry is `dj`, with the display name `DJ Wynyard`. Its biography remains `null` until supplied, and its avatar accepts an absolute HTTPS URL to the supplied JPG. Keep every supported social key in the author file with `null` defaults; the author page renders only non-empty valid URLs. The post contract stays stable when profile details are filled in later.
+The first author entry is `dj`, with the display name `DJ Wynyard-McClay`. Its biography remains `null` until supplied, and its avatar accepts an absolute HTTPS URL to the supplied JPG. Keep every supported social key in the author file with `null` defaults; the author page renders only non-empty valid URLs. The post contract stays stable when profile details are filled in later.
 
 ## Projects
 
@@ -319,7 +319,7 @@ export const podcast = {
   title: "Useful Stash",
   description:
     "Practical guides, technical experiments, tools, and conversations about building, fixing, and understanding useful things.",
-  author: "DJ Wynyard",
+  author: "DJ Wynyard-McClay",
   ownerName: "RePass Cloud",
   ownerEmail: "hello@repasscloud.com",
   language: "en-AU",
@@ -336,7 +336,7 @@ export const videocast = {
 
 The editable description lives in `src/config/podcast.ts`. The proposed text is derived from the current Useful Stash focus on practical technical guidance, tools, experiments, and decision-making; it can be edited there without changing feed code.
 
-`author` and `ownerName` are different RSS concepts. `author` is the public creator/show author displayed by podcast clients. `ownerName` is the administrative owner used with the verification/contact email and does not need to be the same person. Use `DJ Wynyard` as the public podcast author and `RePass Cloud` as the owner.
+`author` and `ownerName` are different RSS concepts. `author` is the public creator/show author displayed by podcast clients. `ownerName` is the administrative owner used with the verification/contact email and does not need to be the same person. Use `DJ Wynyard-McClay` as the public podcast author and `RePass Cloud` as the owner.
 
 The channel default is `explicit: false`. Episode frontmatter also defaults `podcast.explicit` to `false`, while retaining the boolean field so an exceptional explicit episode can be labelled accurately. Current Useful Stash audio and video programmes are expected to remain non-explicit.
 
@@ -748,7 +748,7 @@ The architecture and defaults are now resolved:
 - Author IDs resolve through a dedicated author collection; `dj` is the first author ID.
 - Podcast and videocast title: `Useful Stash`.
 - Podcast description: the proposed editable copy in `src/config/podcast.ts` above.
-- Public podcast author: `DJ Wynyard`.
+- Public podcast author: `DJ Wynyard-McClay`.
 - Administrative owner: `RePass Cloud`.
 - Verification email: `hello@repasscloud.com`.
 - Channel and episode explicit default: `false`, with a per-episode boolean override.
@@ -756,7 +756,7 @@ The architecture and defaults are now resolved:
 - Podcast and videocast use the same square artwork.
 - Released episodes use a generated, immutable UUIDv7 GUID.
 - Episode-specific Spotify and Apple Podcasts URLs are added after publication and the post’s `updatedAt` is updated when republished.
-- The `dj` author displays as `DJ Wynyard`; biography, JPG avatar URL, and social URLs remain nullable and hidden until supplied.
+- The `dj` author displays as `DJ Wynyard-McClay`; biography, JPG avatar URL, and social URLs remain nullable and hidden until supplied.
 - Final square show artwork replaces the placeholder before the implementation is pushed to GitHub.
 - The publisher manually generates and stores each episode UUIDv7 at release time.
 - The single production deployment is named `ustsh-blog`, with D1 database `ustsh-blog-submissions`; local development uses emulation rather than a deployed development environment.

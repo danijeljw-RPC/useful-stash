@@ -29,8 +29,8 @@ test('article schema accepts a complete ordinary article and nullable platform l
   assert.equal(articleSchema.safeParse({ ...validArticle, socialImage: '/images/articles/card.png' }).success, true);
   assert.equal(articleSchema.safeParse({ ...validArticle, socialImage: 'card.png' }).success, false);
   assert.equal(authorSchema.safeParse({
-    name: 'DJ Wynyard', slug: 'dj', role: 'Author and creator', bio: null, avatar: null,
-    avatarAlt: 'DJ Wynyard', website: 'https://usefulstash.com',
+    name: 'DJ Wynyard-McClay', slug: 'dj', role: 'Author and creator', bio: null, avatar: null,
+    avatarAlt: 'DJ Wynyard-McClay', website: 'https://usefulstash.com',
     socials: { github: null, x: null, bluesky: null, mastodon: null, twitch: null, youtube: null, linkedin: null },
     seo: { canonical: null, noindex: false },
   }).success, true);
@@ -55,12 +55,12 @@ test('article schema accepts podcast audio with duration, series and episode', (
 
 test('author schema accepts a local portrait and reusable profile details', () => {
   const result = authorSchema.safeParse({
-    name: 'DJ Wynyard',
+    name: 'DJ Wynyard-McClay',
     slug: 'dj',
     role: 'God of Vortexa',
     bio: 'DJ turns complicated systems into useful things.',
     avatar: '/images/authors/dj.png',
-    avatarAlt: 'Portrait of DJ Wynyard',
+    avatarAlt: 'Portrait of DJ Wynyard-McClay',
     website: 'https://usefulstash.com',
     profile: {
       location: 'Adelaide, SA & Sydney, NSW',
