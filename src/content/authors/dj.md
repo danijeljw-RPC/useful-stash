@@ -1,10 +1,10 @@
 ---
-name: DJ Wynyard
+name: DJ Wynyard-McClay
 slug: dj
 role: God of Vortexa
-bio: DJ Wynyard is a CTO, founder and practical technologist with more than 20 years in software, platforms and automation. He builds complicated systems, breaks fashionable ideas down to their useful parts, and explains what actually worked—with runnable examples, honest caveats and considerably less corporate bullshit.
+bio: DJ Wynyard-McClay is a CTO, founder and practical technologist with more than 20 years in software, platforms and automation. He builds complicated systems, breaks fashionable ideas down to their useful parts, and explains what actually worked—with runnable examples, honest caveats and considerably less corporate bullshit.
 avatar: /images/authors/dj.png
-avatarAlt: Portrait of DJ Wynyard
+avatarAlt: Portrait of DJ Wynyard-McClay
 website: https://usefulstash.com
 profile:
   location: ADL/SYD 🇦🇺
@@ -21,7 +21,7 @@ socials:
   mastodon: null
   twitch: null
   youtube: https://www.youtube.com/@usefulstash
-  linkedin: https://au.linkedin.com/in/djwynyard
+  linkedin: https://au.linkedin.com/in/djWynyard-McClay
 seo:
   canonical: https://usefulstash.com/authors/dj/
   noindex: false

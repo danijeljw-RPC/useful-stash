@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 DJ Wynyard
+# Copyright (c) 2026 DJ Wynyard-McClay
 # https://usefulstash.com/downloads/LICENSE-tidy-downloads.txt
 set -euo pipefail
 # Bash 3.2 (macOS) ignores failed [[ ]] under set -e, so assert explicitly.

@@ -11,7 +11,7 @@ import {
   buildWebsite,
 } from '../src/utils/structured-data.ts';
 
-const author = { name: 'DJ Wynyard', slug: 'dj', avatar: null, website: 'https://usefulstash.com', socials: {} };
+const author = { name: 'DJ Wynyard-McClay', slug: 'dj', avatar: null, website: 'https://usefulstash.com', socials: {} };
 
 test('blog posting data uses canonical URLs, visible dates, image, and resolved authors', () => {
   const value = buildBlogPosting({
@@ -22,7 +22,7 @@ test('blog posting data uses canonical URLs, visible dates, image, and resolved 
   assert.equal(value['@type'], 'BlogPosting');
   assert.equal(value.mainEntityOfPage, 'https://usefulstash.com/stash/useful-title/');
   assert.equal(value.image, 'https://usefulstash.com/social-card.png');
-  assert.deepEqual(value.author, [{ '@type': 'Person', name: 'DJ Wynyard', url: 'https://usefulstash.com/authors/dj/' }]);
+  assert.deepEqual(value.author, [{ '@type': 'Person', name: 'DJ Wynyard-McClay', url: 'https://usefulstash.com/authors/dj/' }]);
   assert.equal(value.dateModified, '2026-09-19T00:00:00.000Z');
 });
 

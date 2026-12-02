@@ -2,7 +2,7 @@ export const podcast = {
   title: 'Useful Stash',
   description:
     'Practical guides, technical experiments, tools, and conversations about building, fixing, and understanding useful things.',
-  author: 'DJ Wynyard',
+  author: 'DJ Wynyard-McClay',
   ownerName: 'RePass Cloud',
   ownerEmail: 'hello@repasscloud.com',
   language: 'en-AU',

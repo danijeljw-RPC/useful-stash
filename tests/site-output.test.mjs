@@ -74,10 +74,10 @@ test('sitemap lists published articles', async () => {
 test('DJ author page publishes the full profile and reusable author sections', async () => {
   const html = await readBuilt('authors/dj/index.html');
 
-  assert.match(html, /<h1[^>]*>DJ Wynyard<\/h1>/);
+  assert.match(html, /<h1[^>]*>DJ Wynyard-McClay<\/h1>/);
   assert.match(html, /God of Vortexa/);
   assert.match(html, /src="\/images\/authors\/dj\.png"/);
-  assert.match(html, /alt="Portrait of DJ Wynyard"/);
+  assert.match(html, /alt="Portrait of DJ Wynyard-McClay"/);
   assert.match(html, /ADL\/SYD/);
   assert.match(html, /20\+ years/);
   assert.match(html, /C# and modern \.NET/);
